@@ -1,0 +1,14 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - flux-system.yaml
+  - ../../repos/
+  - ../../system/external-secrets/
+  - ../../system/1password/
+  - ../../system/tailscale/
+  - ../../cert-manager/
+  - ../../monitoring/
+  - ../../envoy/
+  # Add app namespaces here as you create them:
+  # - ../../apps/tasks/
+  # - ../../apps/finance/
